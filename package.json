@@ -2,7 +2,10 @@
   "name": "@org/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "test": "nx test my-component",
+    "build": "nx build my-component"
+  },
   "private": true,
   "devDependencies": {
     "@nx/js": "22.5.0",
